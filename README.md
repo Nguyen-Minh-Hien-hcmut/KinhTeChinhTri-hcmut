@@ -9,9 +9,10 @@ Web ôn thi trắc nghiệm **Kinh tế chính trị Mác – Lênin** (HCMUT), 
 - 61 thẻ lý thuyết ngắn, 235 câu trắc nghiệm có giải thích.
 - Bài tập giá trị thặng dư với số đổi mỗi lần, ghép công thức.
 - Thi thử 40 câu trong 50 phút, sổ lỗi, trang 15 phút cuối.
+- Bốn linh vật 3D: chạm để nghe mẹo, kéo thả để mang theo, tắt được trong Cài đặt.
 - Kệ sách 14 tài liệu, 443 trang: slide 6 chương, đề và câu hỏi trắc nghiệm, bài tập, đề cương. Đọc và tìm chữ ngay trên web.
 
-Dùng không cần mạng: tải `index.html` về rồi mở bằng trình duyệt (riêng kệ sách cần có mạng). Tiến độ lưu trong từng trình duyệt, nên học trên một máy, hoặc chuyển bằng mã trong **Tùy chỉnh**.
+Dùng không cần mạng: tải `index.html` về rồi mở bằng trình duyệt (riêng kệ sách cần có mạng). Tiến độ lưu trong từng trình duyệt, nên học trên một máy, hoặc chuyển bằng mã trong **Cài đặt**.
 
 ## Bản quyền và cảnh báo
 © Nguyễn Minh Hiển - Claude. Tài liệu ôn tập miễn phí.
